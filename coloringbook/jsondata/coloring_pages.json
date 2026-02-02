@@ -722,6 +722,41 @@
       "nameKey": "pageOcean2026020222240032",
       "imagePath": "ocean_20260202222400_32.png",
       "categoryId": "ocean"
+    },
+    {
+      "id": "desserts_20260203012550_00",
+      "name": "Desserts 20260203012550 00",
+      "nameKey": "pageDesserts2026020301255000",
+      "imagePath": "desserts_20260203012550_00.png",
+      "categoryId": "desserts"
+    },
+    {
+      "id": "desserts_20260203012550_01",
+      "name": "Desserts 20260203012550 01",
+      "nameKey": "pageDesserts2026020301255001",
+      "imagePath": "desserts_20260203012550_01.png",
+      "categoryId": "desserts"
+    },
+    {
+      "id": "desserts_20260203012550_02",
+      "name": "Desserts 20260203012550 02",
+      "nameKey": "pageDesserts2026020301255002",
+      "imagePath": "desserts_20260203012550_02.png",
+      "categoryId": "desserts"
+    },
+    {
+      "id": "desserts_20260203012550_03",
+      "name": "Desserts 20260203012550 03",
+      "nameKey": "pageDesserts2026020301255003",
+      "imagePath": "desserts_20260203012550_03.png",
+      "categoryId": "desserts"
+    },
+    {
+      "id": "desserts_20260203012550_04",
+      "name": "Desserts 20260203012550 04",
+      "nameKey": "pageDesserts2026020301255004",
+      "imagePath": "desserts_20260203012550_04.png",
+      "categoryId": "desserts"
     }
   ]
 }
